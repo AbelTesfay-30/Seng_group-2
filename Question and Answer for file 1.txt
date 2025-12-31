@@ -1,0 +1,38 @@
+What does git add do?
+What is the use of -u (setting the upstream)?
+o What is a commit?
+o What is git pull?
+o What is a branch?
+o What is a merge conflict?
+o Write command to clone remote repository
+o Write command to connect your local repository to remote repository
+o Write command to push your local repository latest commits to remote
+repository (for the first time)
+o Write command to pull updated changes from remote repository
+            Answer
+            
+1. What does `git add` do?
+Stages files or changes to be included in the next commit.
+2. What is the use of `-u` (set upstream)?
+Links a local branch to a remote branch for future push and pull commands.
+3. What is a commit?
+A saved snapshot of staged changes in the repository.
+4. What is `git pull'?
+Fetches and merges changes from a remote repository into the local branch.
+
+5. What is a branch?
+An independent line of development in a repository.
+6. What is a merge conflict?
+A situation where Git cannot automatically merge changes.
+7. Command to clone a remote repository:
+bash
+git clone <repository-url>
+8. Command to connect local repository to remote:
+bash
+git remote add origin <repository-url>
+9. Command to push local commits to remote (first time):
+bash
+git push -u origin main
+10. Command to pull updated changes from remote:
+bash
+git pull origin main
