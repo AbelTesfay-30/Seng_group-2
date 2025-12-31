@@ -1,0 +1,62 @@
+1. What command initializes a new Git repository?**
+`git init`
+This command creates a new local Git repository in the current directory.
+2. How do you clone an existing repository from GitHub?**
+`git clone <repository_url>`
+It creates a local copy of a remote GitHub repository.
+3. How do you check the remote URL of your repository?**
+`git remote -v`
+This shows the fetch and push URLs associated with the repository.
+4. How do you check the current status of files in your repository?**
+`git status`
+It displays staged, unstaged, and untracked files.
+5. How do you stage a single file for commit?**
+`git add <filename>`
+This stages one specific file.
+6. How do you stage all modified files at once?**
+`git add .`
+This stages all changed and new files in the current directory.
+7. What command is used to commit staged changes with a message?**
+`git commit -m "commit message"`
+It saves the staged changes to the repository history.
+8. Which command shows the differences between unstaged changes and the last commit?**
+`git diff`
+It displays changes that have not yet been staged.
+9. How do you see the differences for files that are already staged for commit?**
+`git diff --staged`
+It shows differences between staged files and the last commit.
+10. Which command displays the commit history?**
+`git log`
+It shows a detailed history of commits.
+11. How do you show commit history in one line per commit?**
+`git log --oneline`
+It provides a compact view of commit history.
+12. How do you list all local branches?**
+`git branch`
+It lists all branches and highlights the current branch.
+13. How do you create a new branch?**
+`git branch <branch_name>`
+This creates a new branch without switching to it.
+14. How do you switch to an existing branch?**
+`git checkout <branch_name>`
+It changes the current working branch.
+15. How can you create a new branch and switch to it at the same time?**
+`git checkout -b <branch_name>`
+This creates and switches to the new branch in one step.
+16. How do you merge a branch into your current branch?**
+`git merge <branch_name>`
+It combines changes from another branch into the current one.
+17. What happens if there are conflicting changes during a merge?**
+Git pauses the merge and asks the user to manually resolve conflicts before continuing.
+18. What command is used to pull changes from the remote repository?**
+`git pull`
+It fetches and merges changes from the remote repository.
+19. What command is used to push your local commits to the remote repository?**
+`git push`
+It uploads local commits to the remote repository.
+20. What should you do if `git pull` says “Your local changes would be overwritten by merge”?**
+You should either commit your changes or stash them using `git stash`, then run `git pull` again.
+21. What is a Git conflict?**
+A Git conflict occurs when Git cannot automatically merge changes from different sources.
+22. When does a conflict occur?**
+A conflict occurs when two or more people modify the same line of a file differently.
